@@ -1,0 +1,7 @@
+condition,condition_value,evaluated,accuracy,mean_wall_seconds
+clean,original reference,40,0.7,10.0678325
+compression,32k,40,0.725,9.451827499999998
+compression,64k,40,0.7,9.7551725
+noise,10,40,0.5,9.934524999999999
+noise,20,40,0.575,10.2405
+short,,120,0.75,70.35006083333334

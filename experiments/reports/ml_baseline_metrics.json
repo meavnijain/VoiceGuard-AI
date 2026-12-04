@@ -1,0 +1,20 @@
+{
+  "random_forest": {
+    "accuracy": 1.0,
+    "precision_spoof": 1.0,
+    "recall_spoof": 1.0,
+    "f1_spoof": 1.0,
+    "n_samples": 40,
+    "cv_folds": 5,
+    "positive_label_spoof": 0
+  },
+  "svm_rbf": {
+    "accuracy": 1.0,
+    "precision_spoof": 1.0,
+    "recall_spoof": 1.0,
+    "f1_spoof": 1.0,
+    "n_samples": 40,
+    "cv_folds": 5,
+    "positive_label_spoof": 0
+  }
+}

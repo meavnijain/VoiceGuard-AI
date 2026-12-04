@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "VoiceGuard AI",
+  "version": "1.0.0",
+  "description": "Real-time AI-powered voice deepfake detection.",
+  "permissions": [
+    "activeTab",
+    "tabCapture",
+    "offscreen"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "VoiceGuard AI"
+  }
+}

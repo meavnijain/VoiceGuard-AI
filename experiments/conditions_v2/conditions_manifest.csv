@@ -1,0 +1,321 @@
+filepath,condition,label,class_name,duration_target_seconds,condition_value
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (1)_clean.wav,clean,1,bonafide,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (1)_short_0.5s.wav,short,1,bonafide,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (1)_short_1s.wav,short,1,bonafide,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (1)_short_2s.wav,short,1,bonafide,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (1)_noise_20dB.wav,noise,1,bonafide,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (1)_noise_10dB.wav,noise,1,bonafide,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (1)_mp3_64k.wav,compression,1,bonafide,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (1)_mp3_32k.wav,compression,1,bonafide,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (10)_clean.wav,clean,1,bonafide,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (10)_short_0.5s.wav,short,1,bonafide,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (10)_short_1s.wav,short,1,bonafide,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (10)_short_2s.wav,short,1,bonafide,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (10)_noise_20dB.wav,noise,1,bonafide,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (10)_noise_10dB.wav,noise,1,bonafide,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (10)_mp3_64k.wav,compression,1,bonafide,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (10)_mp3_32k.wav,compression,1,bonafide,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (11)_clean.wav,clean,1,bonafide,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (11)_short_0.5s.wav,short,1,bonafide,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (11)_short_1s.wav,short,1,bonafide,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (11)_short_2s.wav,short,1,bonafide,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (11)_noise_20dB.wav,noise,1,bonafide,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (11)_noise_10dB.wav,noise,1,bonafide,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (11)_mp3_64k.wav,compression,1,bonafide,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (11)_mp3_32k.wav,compression,1,bonafide,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (12)_clean.wav,clean,1,bonafide,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (12)_short_0.5s.wav,short,1,bonafide,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (12)_short_1s.wav,short,1,bonafide,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (12)_short_2s.wav,short,1,bonafide,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (12)_noise_20dB.wav,noise,1,bonafide,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (12)_noise_10dB.wav,noise,1,bonafide,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (12)_mp3_64k.wav,compression,1,bonafide,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (12)_mp3_32k.wav,compression,1,bonafide,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (13)_clean.wav,clean,1,bonafide,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (13)_short_0.5s.wav,short,1,bonafide,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (13)_short_1s.wav,short,1,bonafide,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (13)_short_2s.wav,short,1,bonafide,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (13)_noise_20dB.wav,noise,1,bonafide,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (13)_noise_10dB.wav,noise,1,bonafide,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (13)_mp3_64k.wav,compression,1,bonafide,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (13)_mp3_32k.wav,compression,1,bonafide,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (14)_clean.wav,clean,1,bonafide,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (14)_short_0.5s.wav,short,1,bonafide,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (14)_short_1s.wav,short,1,bonafide,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (14)_short_2s.wav,short,1,bonafide,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (14)_noise_20dB.wav,noise,1,bonafide,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (14)_noise_10dB.wav,noise,1,bonafide,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (14)_mp3_64k.wav,compression,1,bonafide,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (14)_mp3_32k.wav,compression,1,bonafide,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (15)_clean.wav,clean,1,bonafide,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (15)_short_0.5s.wav,short,1,bonafide,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (15)_short_1s.wav,short,1,bonafide,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (15)_short_2s.wav,short,1,bonafide,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (15)_noise_20dB.wav,noise,1,bonafide,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (15)_noise_10dB.wav,noise,1,bonafide,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (15)_mp3_64k.wav,compression,1,bonafide,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (15)_mp3_32k.wav,compression,1,bonafide,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (16)_clean.wav,clean,1,bonafide,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (16)_short_0.5s.wav,short,1,bonafide,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (16)_short_1s.wav,short,1,bonafide,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (16)_short_2s.wav,short,1,bonafide,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (16)_noise_20dB.wav,noise,1,bonafide,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (16)_noise_10dB.wav,noise,1,bonafide,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (16)_mp3_64k.wav,compression,1,bonafide,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (16)_mp3_32k.wav,compression,1,bonafide,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (17)_clean.wav,clean,1,bonafide,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (17)_short_0.5s.wav,short,1,bonafide,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (17)_short_1s.wav,short,1,bonafide,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (17)_short_2s.wav,short,1,bonafide,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (17)_noise_20dB.wav,noise,1,bonafide,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (17)_noise_10dB.wav,noise,1,bonafide,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (17)_mp3_64k.wav,compression,1,bonafide,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (17)_mp3_32k.wav,compression,1,bonafide,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (18)_clean.wav,clean,1,bonafide,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (18)_short_0.5s.wav,short,1,bonafide,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (18)_short_1s.wav,short,1,bonafide,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (18)_short_2s.wav,short,1,bonafide,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (18)_noise_20dB.wav,noise,1,bonafide,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (18)_noise_10dB.wav,noise,1,bonafide,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (18)_mp3_64k.wav,compression,1,bonafide,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (18)_mp3_32k.wav,compression,1,bonafide,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (19)_clean.wav,clean,1,bonafide,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (19)_short_0.5s.wav,short,1,bonafide,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (19)_short_1s.wav,short,1,bonafide,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (19)_short_2s.wav,short,1,bonafide,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (19)_noise_20dB.wav,noise,1,bonafide,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (19)_noise_10dB.wav,noise,1,bonafide,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (19)_mp3_64k.wav,compression,1,bonafide,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (19)_mp3_32k.wav,compression,1,bonafide,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (2)_clean.wav,clean,1,bonafide,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (2)_short_0.5s.wav,short,1,bonafide,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (2)_short_1s.wav,short,1,bonafide,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (2)_short_2s.wav,short,1,bonafide,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (2)_noise_20dB.wav,noise,1,bonafide,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (2)_noise_10dB.wav,noise,1,bonafide,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (2)_mp3_64k.wav,compression,1,bonafide,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (2)_mp3_32k.wav,compression,1,bonafide,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (20)_clean.wav,clean,1,bonafide,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (20)_short_0.5s.wav,short,1,bonafide,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (20)_short_1s.wav,short,1,bonafide,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (20)_short_2s.wav,short,1,bonafide,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (20)_noise_20dB.wav,noise,1,bonafide,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (20)_noise_10dB.wav,noise,1,bonafide,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (20)_mp3_64k.wav,compression,1,bonafide,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (20)_mp3_32k.wav,compression,1,bonafide,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (3)_clean.wav,clean,1,bonafide,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (3)_short_0.5s.wav,short,1,bonafide,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (3)_short_1s.wav,short,1,bonafide,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (3)_short_2s.wav,short,1,bonafide,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (3)_noise_20dB.wav,noise,1,bonafide,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (3)_noise_10dB.wav,noise,1,bonafide,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (3)_mp3_64k.wav,compression,1,bonafide,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (3)_mp3_32k.wav,compression,1,bonafide,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (4)_clean.wav,clean,1,bonafide,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (4)_short_0.5s.wav,short,1,bonafide,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (4)_short_1s.wav,short,1,bonafide,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (4)_short_2s.wav,short,1,bonafide,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (4)_noise_20dB.wav,noise,1,bonafide,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (4)_noise_10dB.wav,noise,1,bonafide,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (4)_mp3_64k.wav,compression,1,bonafide,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (4)_mp3_32k.wav,compression,1,bonafide,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (5)_clean.wav,clean,1,bonafide,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (5)_short_0.5s.wav,short,1,bonafide,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (5)_short_1s.wav,short,1,bonafide,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (5)_short_2s.wav,short,1,bonafide,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (5)_noise_20dB.wav,noise,1,bonafide,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (5)_noise_10dB.wav,noise,1,bonafide,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (5)_mp3_64k.wav,compression,1,bonafide,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (5)_mp3_32k.wav,compression,1,bonafide,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (6)_clean.wav,clean,1,bonafide,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (6)_short_0.5s.wav,short,1,bonafide,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (6)_short_1s.wav,short,1,bonafide,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (6)_short_2s.wav,short,1,bonafide,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (6)_noise_20dB.wav,noise,1,bonafide,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (6)_noise_10dB.wav,noise,1,bonafide,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (6)_mp3_64k.wav,compression,1,bonafide,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (6)_mp3_32k.wav,compression,1,bonafide,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (7)_clean.wav,clean,1,bonafide,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (7)_short_0.5s.wav,short,1,bonafide,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (7)_short_1s.wav,short,1,bonafide,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (7)_short_2s.wav,short,1,bonafide,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (7)_noise_20dB.wav,noise,1,bonafide,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (7)_noise_10dB.wav,noise,1,bonafide,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (7)_mp3_64k.wav,compression,1,bonafide,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (7)_mp3_32k.wav,compression,1,bonafide,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (8)_clean.wav,clean,1,bonafide,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (8)_short_0.5s.wav,short,1,bonafide,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (8)_short_1s.wav,short,1,bonafide,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (8)_short_2s.wav,short,1,bonafide,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (8)_noise_20dB.wav,noise,1,bonafide,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (8)_noise_10dB.wav,noise,1,bonafide,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (8)_mp3_64k.wav,compression,1,bonafide,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (8)_mp3_32k.wav,compression,1,bonafide,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (9)_clean.wav,clean,1,bonafide,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (9)_short_0.5s.wav,short,1,bonafide,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (9)_short_1s.wav,short,1,bonafide,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (9)_short_2s.wav,short,1,bonafide,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (9)_noise_20dB.wav,noise,1,bonafide,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (9)_noise_10dB.wav,noise,1,bonafide,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (9)_mp3_64k.wav,compression,1,bonafide,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\bonafide\Recording (9)_mp3_32k.wav,compression,1,bonafide,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_001_clean.wav,clean,0,spoof,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_001_short_0.5s.wav,short,0,spoof,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_001_short_1s.wav,short,0,spoof,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_001_short_2s.wav,short,0,spoof,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_001_noise_20dB.wav,noise,0,spoof,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_001_noise_10dB.wav,noise,0,spoof,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_001_mp3_64k.wav,compression,0,spoof,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_001_mp3_32k.wav,compression,0,spoof,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_002_clean.wav,clean,0,spoof,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_002_short_0.5s.wav,short,0,spoof,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_002_short_1s.wav,short,0,spoof,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_002_short_2s.wav,short,0,spoof,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_002_noise_20dB.wav,noise,0,spoof,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_002_noise_10dB.wav,noise,0,spoof,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_002_mp3_64k.wav,compression,0,spoof,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_002_mp3_32k.wav,compression,0,spoof,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_003_clean.wav,clean,0,spoof,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_003_short_0.5s.wav,short,0,spoof,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_003_short_1s.wav,short,0,spoof,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_003_short_2s.wav,short,0,spoof,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_003_noise_20dB.wav,noise,0,spoof,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_003_noise_10dB.wav,noise,0,spoof,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_003_mp3_64k.wav,compression,0,spoof,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_003_mp3_32k.wav,compression,0,spoof,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_004_clean.wav,clean,0,spoof,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_004_short_0.5s.wav,short,0,spoof,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_004_short_1s.wav,short,0,spoof,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_004_short_2s.wav,short,0,spoof,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_004_noise_20dB.wav,noise,0,spoof,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_004_noise_10dB.wav,noise,0,spoof,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_004_mp3_64k.wav,compression,0,spoof,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_004_mp3_32k.wav,compression,0,spoof,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_005_clean.wav,clean,0,spoof,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_005_short_0.5s.wav,short,0,spoof,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_005_short_1s.wav,short,0,spoof,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_005_short_2s.wav,short,0,spoof,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_005_noise_20dB.wav,noise,0,spoof,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_005_noise_10dB.wav,noise,0,spoof,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_005_mp3_64k.wav,compression,0,spoof,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_005_mp3_32k.wav,compression,0,spoof,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_006_clean.wav,clean,0,spoof,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_006_short_0.5s.wav,short,0,spoof,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_006_short_1s.wav,short,0,spoof,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_006_short_2s.wav,short,0,spoof,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_006_noise_20dB.wav,noise,0,spoof,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_006_noise_10dB.wav,noise,0,spoof,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_006_mp3_64k.wav,compression,0,spoof,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_006_mp3_32k.wav,compression,0,spoof,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_007_clean.wav,clean,0,spoof,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_007_short_0.5s.wav,short,0,spoof,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_007_short_1s.wav,short,0,spoof,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_007_short_2s.wav,short,0,spoof,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_007_noise_20dB.wav,noise,0,spoof,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_007_noise_10dB.wav,noise,0,spoof,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_007_mp3_64k.wav,compression,0,spoof,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_007_mp3_32k.wav,compression,0,spoof,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_008_clean.wav,clean,0,spoof,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_008_short_0.5s.wav,short,0,spoof,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_008_short_1s.wav,short,0,spoof,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_008_short_2s.wav,short,0,spoof,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_008_noise_20dB.wav,noise,0,spoof,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_008_noise_10dB.wav,noise,0,spoof,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_008_mp3_64k.wav,compression,0,spoof,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_008_mp3_32k.wav,compression,0,spoof,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_009_clean.wav,clean,0,spoof,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_009_short_0.5s.wav,short,0,spoof,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_009_short_1s.wav,short,0,spoof,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_009_short_2s.wav,short,0,spoof,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_009_noise_20dB.wav,noise,0,spoof,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_009_noise_10dB.wav,noise,0,spoof,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_009_mp3_64k.wav,compression,0,spoof,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_009_mp3_32k.wav,compression,0,spoof,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_010_clean.wav,clean,0,spoof,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_010_short_0.5s.wav,short,0,spoof,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_010_short_1s.wav,short,0,spoof,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_010_short_2s.wav,short,0,spoof,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_010_noise_20dB.wav,noise,0,spoof,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_010_noise_10dB.wav,noise,0,spoof,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_010_mp3_64k.wav,compression,0,spoof,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_010_mp3_32k.wav,compression,0,spoof,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_011_clean.wav,clean,0,spoof,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_011_short_0.5s.wav,short,0,spoof,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_011_short_1s.wav,short,0,spoof,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_011_short_2s.wav,short,0,spoof,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_011_noise_20dB.wav,noise,0,spoof,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_011_noise_10dB.wav,noise,0,spoof,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_011_mp3_64k.wav,compression,0,spoof,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_011_mp3_32k.wav,compression,0,spoof,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_012_clean.wav,clean,0,spoof,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_012_short_0.5s.wav,short,0,spoof,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_012_short_1s.wav,short,0,spoof,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_012_short_2s.wav,short,0,spoof,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_012_noise_20dB.wav,noise,0,spoof,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_012_noise_10dB.wav,noise,0,spoof,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_012_mp3_64k.wav,compression,0,spoof,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_012_mp3_32k.wav,compression,0,spoof,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_013_clean.wav,clean,0,spoof,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_013_short_0.5s.wav,short,0,spoof,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_013_short_1s.wav,short,0,spoof,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_013_short_2s.wav,short,0,spoof,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_013_noise_20dB.wav,noise,0,spoof,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_013_noise_10dB.wav,noise,0,spoof,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_013_mp3_64k.wav,compression,0,spoof,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_013_mp3_32k.wav,compression,0,spoof,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_014_clean.wav,clean,0,spoof,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_014_short_0.5s.wav,short,0,spoof,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_014_short_1s.wav,short,0,spoof,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_014_short_2s.wav,short,0,spoof,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_014_noise_20dB.wav,noise,0,spoof,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_014_noise_10dB.wav,noise,0,spoof,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_014_mp3_64k.wav,compression,0,spoof,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_014_mp3_32k.wav,compression,0,spoof,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_015_clean.wav,clean,0,spoof,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_015_short_0.5s.wav,short,0,spoof,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_015_short_1s.wav,short,0,spoof,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_015_short_2s.wav,short,0,spoof,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_015_noise_20dB.wav,noise,0,spoof,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_015_noise_10dB.wav,noise,0,spoof,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_015_mp3_64k.wav,compression,0,spoof,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_015_mp3_32k.wav,compression,0,spoof,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_016_clean.wav,clean,0,spoof,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_016_short_0.5s.wav,short,0,spoof,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_016_short_1s.wav,short,0,spoof,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_016_short_2s.wav,short,0,spoof,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_016_noise_20dB.wav,noise,0,spoof,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_016_noise_10dB.wav,noise,0,spoof,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_016_mp3_64k.wav,compression,0,spoof,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_016_mp3_32k.wav,compression,0,spoof,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_017_clean.wav,clean,0,spoof,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_017_short_0.5s.wav,short,0,spoof,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_017_short_1s.wav,short,0,spoof,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_017_short_2s.wav,short,0,spoof,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_017_noise_20dB.wav,noise,0,spoof,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_017_noise_10dB.wav,noise,0,spoof,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_017_mp3_64k.wav,compression,0,spoof,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_017_mp3_32k.wav,compression,0,spoof,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_018_clean.wav,clean,0,spoof,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_018_short_0.5s.wav,short,0,spoof,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_018_short_1s.wav,short,0,spoof,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_018_short_2s.wav,short,0,spoof,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_018_noise_20dB.wav,noise,0,spoof,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_018_noise_10dB.wav,noise,0,spoof,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_018_mp3_64k.wav,compression,0,spoof,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_018_mp3_32k.wav,compression,0,spoof,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_019_clean.wav,clean,0,spoof,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_019_short_0.5s.wav,short,0,spoof,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_019_short_1s.wav,short,0,spoof,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_019_short_2s.wav,short,0,spoof,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_019_noise_20dB.wav,noise,0,spoof,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_019_noise_10dB.wav,noise,0,spoof,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_019_mp3_64k.wav,compression,0,spoof,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_019_mp3_32k.wav,compression,0,spoof,,32k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_020_clean.wav,clean,0,spoof,,original reference
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_020_short_0.5s.wav,short,0,spoof,0.5,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_020_short_1s.wav,short,0,spoof,1.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_020_short_2s.wav,short,0,spoof,2.0,
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_020_noise_20dB.wav,noise,0,spoof,,20
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_020_noise_10dB.wav,noise,0,spoof,,10
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_020_mp3_64k.wav,compression,0,spoof,,64k
+D:\VoiceGuard-AI\experiments\conditions_v2\spoof\fake_020_mp3_32k.wav,compression,0,spoof,,32k

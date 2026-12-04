@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>VoiceGuard AI</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main>
+    <h2>VoiceGuard AI</h2>
+    <p>Real-time voice deepfake detection</p>
+
+    <div id="status">Ready</div>
+
+    <button id="start">Start Monitoring</button>
+    <button id="stop">Stop Monitoring</button>
+
+    <section>
+      <h3>Detection Result</h3>
+      <div id="result">Waiting for audio...</div>
+      <div id="scores"></div>
+    </section>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>

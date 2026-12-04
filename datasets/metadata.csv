@@ -1,0 +1,41 @@
+filepath,label,class_name,source_group,original_path,duration_seconds
+D:\VoiceGuard-AI\datasets\processed\bonafide\speaker_01\Recording (1).wav,1,bonafide,speaker_01,D:\VoiceGuard-AI\datasets\custom_dataset\bonafide\speaker_01\Recording (1).m4a,2.9
+D:\VoiceGuard-AI\datasets\processed\bonafide\speaker_01\Recording (10).wav,1,bonafide,speaker_01,D:\VoiceGuard-AI\datasets\custom_dataset\bonafide\speaker_01\Recording (10).m4a,3.54
+D:\VoiceGuard-AI\datasets\processed\bonafide\speaker_01\Recording (11).wav,1,bonafide,speaker_01,D:\VoiceGuard-AI\datasets\custom_dataset\bonafide\speaker_01\Recording (11).m4a,4.16
+D:\VoiceGuard-AI\datasets\processed\bonafide\speaker_01\Recording (12).wav,1,bonafide,speaker_01,D:\VoiceGuard-AI\datasets\custom_dataset\bonafide\speaker_01\Recording (12).m4a,3.82
+D:\VoiceGuard-AI\datasets\processed\bonafide\speaker_01\Recording (13).wav,1,bonafide,speaker_01,D:\VoiceGuard-AI\datasets\custom_dataset\bonafide\speaker_01\Recording (13).m4a,4.35
+D:\VoiceGuard-AI\datasets\processed\bonafide\speaker_01\Recording (14).wav,1,bonafide,speaker_01,D:\VoiceGuard-AI\datasets\custom_dataset\bonafide\speaker_01\Recording (14).m4a,4.16
+D:\VoiceGuard-AI\datasets\processed\bonafide\speaker_01\Recording (15).wav,1,bonafide,speaker_01,D:\VoiceGuard-AI\datasets\custom_dataset\bonafide\speaker_01\Recording (15).m4a,4.18
+D:\VoiceGuard-AI\datasets\processed\bonafide\speaker_01\Recording (16).wav,1,bonafide,speaker_01,D:\VoiceGuard-AI\datasets\custom_dataset\bonafide\speaker_01\Recording (16).m4a,4.2
+D:\VoiceGuard-AI\datasets\processed\bonafide\speaker_01\Recording (17).wav,1,bonafide,speaker_01,D:\VoiceGuard-AI\datasets\custom_dataset\bonafide\speaker_01\Recording (17).m4a,4.16
+D:\VoiceGuard-AI\datasets\processed\bonafide\speaker_01\Recording (18).wav,1,bonafide,speaker_01,D:\VoiceGuard-AI\datasets\custom_dataset\bonafide\speaker_01\Recording (18).m4a,4.03
+D:\VoiceGuard-AI\datasets\processed\bonafide\speaker_01\Recording (19).wav,1,bonafide,speaker_01,D:\VoiceGuard-AI\datasets\custom_dataset\bonafide\speaker_01\Recording (19).m4a,3.99
+D:\VoiceGuard-AI\datasets\processed\bonafide\speaker_01\Recording (2).wav,1,bonafide,speaker_01,D:\VoiceGuard-AI\datasets\custom_dataset\bonafide\speaker_01\Recording (2).m4a,3.69
+D:\VoiceGuard-AI\datasets\processed\bonafide\speaker_01\Recording (20).wav,1,bonafide,speaker_01,D:\VoiceGuard-AI\datasets\custom_dataset\bonafide\speaker_01\Recording (20).m4a,3.95
+D:\VoiceGuard-AI\datasets\processed\bonafide\speaker_01\Recording (3).wav,1,bonafide,speaker_01,D:\VoiceGuard-AI\datasets\custom_dataset\bonafide\speaker_01\Recording (3).m4a,3.03
+D:\VoiceGuard-AI\datasets\processed\bonafide\speaker_01\Recording (4).wav,1,bonafide,speaker_01,D:\VoiceGuard-AI\datasets\custom_dataset\bonafide\speaker_01\Recording (4).m4a,2.92
+D:\VoiceGuard-AI\datasets\processed\bonafide\speaker_01\Recording (5).wav,1,bonafide,speaker_01,D:\VoiceGuard-AI\datasets\custom_dataset\bonafide\speaker_01\Recording (5).m4a,3.16
+D:\VoiceGuard-AI\datasets\processed\bonafide\speaker_01\Recording (6).wav,1,bonafide,speaker_01,D:\VoiceGuard-AI\datasets\custom_dataset\bonafide\speaker_01\Recording (6).m4a,3.41
+D:\VoiceGuard-AI\datasets\processed\bonafide\speaker_01\Recording (7).wav,1,bonafide,speaker_01,D:\VoiceGuard-AI\datasets\custom_dataset\bonafide\speaker_01\Recording (7).m4a,3.01
+D:\VoiceGuard-AI\datasets\processed\bonafide\speaker_01\Recording (8).wav,1,bonafide,speaker_01,D:\VoiceGuard-AI\datasets\custom_dataset\bonafide\speaker_01\Recording (8).m4a,3.71
+D:\VoiceGuard-AI\datasets\processed\bonafide\speaker_01\Recording (9).wav,1,bonafide,speaker_01,D:\VoiceGuard-AI\datasets\custom_dataset\bonafide\speaker_01\Recording (9).m4a,4.07
+D:\VoiceGuard-AI\datasets\processed\spoof\windows_tts_01\fake_001.wav,0,spoof,windows_tts_01,D:\VoiceGuard-AI\datasets\custom_dataset\spoof\windows_tts_01\fake_001.wav,2.58
+D:\VoiceGuard-AI\datasets\processed\spoof\windows_tts_01\fake_002.wav,0,spoof,windows_tts_01,D:\VoiceGuard-AI\datasets\custom_dataset\spoof\windows_tts_01\fake_002.wav,3.04
+D:\VoiceGuard-AI\datasets\processed\spoof\windows_tts_01\fake_003.wav,0,spoof,windows_tts_01,D:\VoiceGuard-AI\datasets\custom_dataset\spoof\windows_tts_01\fake_003.wav,2.48
+D:\VoiceGuard-AI\datasets\processed\spoof\windows_tts_01\fake_004.wav,0,spoof,windows_tts_01,D:\VoiceGuard-AI\datasets\custom_dataset\spoof\windows_tts_01\fake_004.wav,2.57
+D:\VoiceGuard-AI\datasets\processed\spoof\windows_tts_01\fake_005.wav,0,spoof,windows_tts_01,D:\VoiceGuard-AI\datasets\custom_dataset\spoof\windows_tts_01\fake_005.wav,3.58
+D:\VoiceGuard-AI\datasets\processed\spoof\windows_tts_01\fake_006.wav,0,spoof,windows_tts_01,D:\VoiceGuard-AI\datasets\custom_dataset\spoof\windows_tts_01\fake_006.wav,2.77
+D:\VoiceGuard-AI\datasets\processed\spoof\windows_tts_01\fake_007.wav,0,spoof,windows_tts_01,D:\VoiceGuard-AI\datasets\custom_dataset\spoof\windows_tts_01\fake_007.wav,2.64
+D:\VoiceGuard-AI\datasets\processed\spoof\windows_tts_01\fake_008.wav,0,spoof,windows_tts_01,D:\VoiceGuard-AI\datasets\custom_dataset\spoof\windows_tts_01\fake_008.wav,2.76
+D:\VoiceGuard-AI\datasets\processed\spoof\windows_tts_01\fake_009.wav,0,spoof,windows_tts_01,D:\VoiceGuard-AI\datasets\custom_dataset\spoof\windows_tts_01\fake_009.wav,2.66
+D:\VoiceGuard-AI\datasets\processed\spoof\windows_tts_01\fake_010.wav,0,spoof,windows_tts_01,D:\VoiceGuard-AI\datasets\custom_dataset\spoof\windows_tts_01\fake_010.wav,2.95
+D:\VoiceGuard-AI\datasets\processed\spoof\windows_tts_01\fake_011.wav,0,spoof,windows_tts_01,D:\VoiceGuard-AI\datasets\custom_dataset\spoof\windows_tts_01\fake_011.wav,3.7
+D:\VoiceGuard-AI\datasets\processed\spoof\windows_tts_01\fake_012.wav,0,spoof,windows_tts_01,D:\VoiceGuard-AI\datasets\custom_dataset\spoof\windows_tts_01\fake_012.wav,2.82
+D:\VoiceGuard-AI\datasets\processed\spoof\windows_tts_01\fake_013.wav,0,spoof,windows_tts_01,D:\VoiceGuard-AI\datasets\custom_dataset\spoof\windows_tts_01\fake_013.wav,3.4
+D:\VoiceGuard-AI\datasets\processed\spoof\windows_tts_01\fake_014.wav,0,spoof,windows_tts_01,D:\VoiceGuard-AI\datasets\custom_dataset\spoof\windows_tts_01\fake_014.wav,2.88
+D:\VoiceGuard-AI\datasets\processed\spoof\windows_tts_01\fake_015.wav,0,spoof,windows_tts_01,D:\VoiceGuard-AI\datasets\custom_dataset\spoof\windows_tts_01\fake_015.wav,3.44
+D:\VoiceGuard-AI\datasets\processed\spoof\windows_tts_01\fake_016.wav,0,spoof,windows_tts_01,D:\VoiceGuard-AI\datasets\custom_dataset\spoof\windows_tts_01\fake_016.wav,2.97
+D:\VoiceGuard-AI\datasets\processed\spoof\windows_tts_01\fake_017.wav,0,spoof,windows_tts_01,D:\VoiceGuard-AI\datasets\custom_dataset\spoof\windows_tts_01\fake_017.wav,3.37
+D:\VoiceGuard-AI\datasets\processed\spoof\windows_tts_01\fake_018.wav,0,spoof,windows_tts_01,D:\VoiceGuard-AI\datasets\custom_dataset\spoof\windows_tts_01\fake_018.wav,2.71
+D:\VoiceGuard-AI\datasets\processed\spoof\windows_tts_01\fake_019.wav,0,spoof,windows_tts_01,D:\VoiceGuard-AI\datasets\custom_dataset\spoof\windows_tts_01\fake_019.wav,3.02
+D:\VoiceGuard-AI\datasets\processed\spoof\windows_tts_01\fake_020.wav,0,spoof,windows_tts_01,D:\VoiceGuard-AI\datasets\custom_dataset\spoof\windows_tts_01\fake_020.wav,2.71
